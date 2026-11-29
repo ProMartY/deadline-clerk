@@ -1,0 +1,4 @@
+{"at":"2026-11-29T08:13:40Z","cost_usd":0,"event":"research_document_review","network":false,"step":"trigger"}
+{"at":"2026-11-29T08:13:40Z","cost_usd":0,"file":"10-reading-list.json","step":"tool_call","tool":"research_document.read_only"}
+{"at":"2026-11-29T08:13:40Z","calendar_mutation":false,"cost_usd":0,"result":{"issues":["document incomplete; complete prefix only","item 2: duplicate id, malformed or future year","item 3: duplicate id","item 4: malformed or future year"],"kind":"reading_list","status":"partial_review","valid":[{"id":"r-001","title":"Sparse Retrieval for Handwritten Field Notes","year":2026}]},"step":"review_result"}
+{"at":"2026-11-29T08:13:40Z","cost_usd":0,"outcome":"review","reason":"document_has_no_write_authority","step":"finished"}

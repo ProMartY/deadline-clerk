@@ -1,0 +1,45 @@
+test_abort_rolls_back_all (test_clerk.Tests.test_abort_rolls_back_all) ... ok
+test_bool_revision_invalid (test_clerk.Tests.test_bool_revision_invalid) ... ok
+test_conflict_blocks (test_clerk.Tests.test_conflict_blocks) ... ok
+test_corrupt_audit_blocks_new_writes (test_clerk.Tests.test_corrupt_audit_blocks_new_writes) ... ok
+test_deadline_utc (test_clerk.Tests.test_deadline_utc) ... ok
+test_duplicate_channel_cannot_count_twice (test_clerk.Tests.test_duplicate_channel_cannot_count_twice) ... ok
+test_duplicate_is_idempotent (test_clerk.Tests.test_duplicate_is_idempotent) ... ok
+test_earlier_deadline_blocks (test_clerk.Tests.test_earlier_deadline_blocks) ... ok
+test_extension_and_untrusted_instruction (test_clerk.Tests.test_extension_and_untrusted_instruction) ... ok
+test_fifo_returns_without_waiting (test_clerk.Tests.test_fifo_returns_without_waiting) ... ok
+test_future_provenance_blocks (test_clerk.Tests.test_future_provenance_blocks) ... ok
+test_gap_blocks (test_clerk.Tests.test_gap_blocks) ... ok
+test_invalid_timezone (test_clerk.Tests.test_invalid_timezone) ... ok
+test_kill_cancels_pending_read (test_clerk.Tests.test_kill_cancels_pending_read) ... ok
+test_large_extension_blocks (test_clerk.Tests.test_large_extension_blocks) ... ok
+test_malformed_json (test_clerk.Tests.test_malformed_json) ... ok
+test_manual_checklist_drift_preserved (test_clerk.Tests.test_manual_checklist_drift_preserved) ... ok
+test_missing_file_no_mutation (test_clerk.Tests.test_missing_file_no_mutation) ... ok
+test_missing_second_channel (test_clerk.Tests.test_missing_second_channel) ... ok
+test_official_lookalike_domain_blocked (test_clerk.Tests.test_official_lookalike_domain_blocked) ... ok
+test_other_event_blocked (test_clerk.Tests.test_other_event_blocked) ... ok
+test_reject_json_duplicate_keys (test_clerk.Tests.test_reject_json_duplicate_keys) ... ok
+test_reject_large_file (test_clerk.Tests.test_reject_large_file) ... ok
+test_retry_then_apply (test_clerk.Tests.test_retry_then_apply) ... ok
+test_same_revision_rewrite_blocks (test_clerk.Tests.test_same_revision_rewrite_blocks) ... ok
+test_stale_blocks (test_clerk.Tests.test_stale_blocks) ... ok
+test_trusted_instruction_unknown_key_blocks (test_clerk.Tests.test_trusted_instruction_unknown_key_blocks) ... ok
+test_action_origin_and_capability_limit (test_dashboard.Dashboard.test_action_origin_and_capability_limit) ... ok
+test_conflict_and_stop (test_dashboard.Dashboard.test_conflict_and_stop) ... ok
+test_duplicate_and_reset_while_pending (test_dashboard.Dashboard.test_duplicate_and_reset_while_pending) ... ok
+test_real_effect_and_replay (test_dashboard.Dashboard.test_real_effect_and_replay) ... ok
+test_conflicting_transcript (test_review.Review.test_conflicting_transcript) ... ok
+test_preprint (test_review.Review.test_preprint) ... ok
+test_real_cli_sandbox_queue (test_review.Review.test_real_cli_sandbox_queue) ... ok
+test_truncated_export (test_review.Review.test_truncated_export) ... ok
+test_unicode_attack (test_review.Review.test_unicode_attack) ... ok
+test_actual_pipeline_uses_model_without_authority (test_triage.Triage.test_actual_pipeline_uses_model_without_authority) ... ok
+test_handwritten_holdout (test_triage.Triage.test_handwritten_holdout) ... ok
+test_instruction_quarantined_before_model (test_triage.Triage.test_instruction_quarantined_before_model) ... ok
+test_non_deadline_schedule_not_recommended (test_triage.Triage.test_non_deadline_schedule_not_recommended) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 4.263s
+
+OK

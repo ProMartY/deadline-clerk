@@ -1,0 +1,12 @@
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"event":"research-sprint","logical_now":"2026-11-29T08:10:00Z","network":false,"step":"trigger"}
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"file":"extension.json","step":"tool_call","tool":"fixture.read"}
+{"at":"2026-11-29T08:16:39Z","attempt":1,"cost_usd":0,"reason":"simulated transient feed outage","step":"retry","tool":"fixture.read"}
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"file":"extension.json","step":"tool_call","tool":"fixture.read"}
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"observations":3,"sha256":"ddd291bfab6bc856bf1f5c2ab10b4d3d43be073e6bab38d47b9d824910cc2418","step":"tool_result","tool":"fixture.read"}
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"deadline":"2026-12-11T18:00:00Z","index":0,"published":"2026-11-29T07:00:00Z","revision":2,"source":"agenda","step":"observation"}
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"deadline":"2026-12-11T18:00:00Z","index":1,"published":"2026-11-29T07:00:00Z","revision":2,"source":"bulletin","step":"observation"}
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"index":2,"reason":"unapproved source endpoint","step":"ignored"}
+{"action":"apply","at":"2026-11-29T08:16:39Z","cost_usd":0,"proposal":{"due":"2026-12-11T18:00:00Z","event":"research-sprint","revision":2},"reason":"two_official_channels_agree","step":"decision"}
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"step":"tool_call","tool":"calendar.set_deadline+checklist.set_deadline"}
+{"after":{"due":"2026-12-11T18:00:00Z","event":"research-sprint","revision":2},"at":"2026-11-29T08:16:39Z","before":{"due":"2026-12-09T18:00:00Z","revision":1},"cost_usd":0,"operation":"5dc35fc8ad97dea01627b57a54fb5666a1882fa76dabd8b6e486afc5f8ed1efe","step":"committed","tool":"calendar.set_deadline+checklist.set_deadline"}
+{"at":"2026-11-29T08:16:39Z","cost_usd":0,"outcome":"apply","reason":"two_official_channels_agree","step":"finished"}
